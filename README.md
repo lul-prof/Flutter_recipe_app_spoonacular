@@ -3,6 +3,15 @@
 A new Flutter project.
 # Flutter_recipe_app_spoonacular
 <img width="377" height="808" alt="8" src="https://github.com/user-attachments/assets/01ec951f-e7bb-4d02-8653-591bc0695bdc" />
+<img width="413" height="916" alt="2" src="https://github.com/user-attachments/assets/97629244-477c-4523-9038-96c9eb7dbeb7" />
+<img width="1451" height="615" alt="resp2" src="https://github.com/user-attachments/assets/92fb7bd5-73f9-4642-8728-66a7998fc254" />
+<img width="607" height="614" alt="resp" src="https://github.com/user-attachments/assets/168faefe-68d9-4ebb-b93e-999c3526818f" />
+<img width="499" height="988" alt="fav" src="https://github.com/user-attachments/assets/f1def2d4-49ab-4267-affb-774bd384a97f" />
+<img width="495" height="1080" alt="Capture" src="https://github.com/user-attachments/assets/378038d0-2726-4871-bedd-dae51d9557db" />
+<img width="330" height="839" alt="alert" src="https://github.com/user-attachments/assets/265cdd40-929f-42c7-8d04-dd918d7b264e" />
+<img width="416" height="857" alt="3" src="https://github.com/user-attachments/assets/9100b3a8-ca10-466e-9ad9-0f2e8a895d95" /><img width="415" height="868" alt="5" src="https://github.com/user-attachments/assets/f96ebafc-db24-4043-9fb9-8afed37681df" />
+<img width="406" height="862" alt="4" src="https://github.com/user-attachments/assets/16a848a3-e8bc-4aab-bcc6-995e364d5411" />
+[mockups.html](https://github.com/user-attachments/files/24563371/mockups.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -205,14 +214,7 @@ A new Flutter project.
 
         .recipe-meta {
             display: flex;
-            justify-content: space-between;<img width="413" height="916" alt="2" src="https://github.com/user-attachments/assets/97629244-477c-4523-9038-96c9eb7dbeb7" />
-<img width="1451" height="615" alt="resp2" src="https://github.com/user-attachments/assets/92fb7bd5-73f9-4642-8728-66a7998fc254" />
-<img width="607" height="614" alt="resp" src="https://github.com/user-attachments/assets/168faefe-68d9-4ebb-b93e-999c3526818f" />
-[mockups.html](https://github.com/user-attachments/files/24563371/mockups.html)
-<img width="499" height="988" alt="fav" src="https://github.com/user-attachments/assets/f1def2d4-49ab-4267-affb-774bd384a97f" />
-<img width="495" height="1080" alt="Capture" src="https://github.com/user-attachments/assets/378038d0-2726-4871-bedd-dae51d9557db" />
-<img width="330" height="839" alt="alert" src="https://github.com/user-attachments/assets/265cdd40-929f-42c7-8d04-dd918d7b264e" />
-
+            justify-content: space-between;
             font-size: 12px;
             color: #666;
         }
@@ -673,8 +675,7 @@ A new Flutter project.
                         <div>• Orange Gradient: #ff6b6b → #ff8e53</div>
                         <div>• White: #ffffff</div>
                         <div>• Gray: #f8f9fa</div>
-                    </div>[recipe_app_guide.html](https://github.com/user-attachments/files/24563378/recipe_app_guide.html)<img width="416" height="857" alt="3" src="https://github.com/user-attachments/assets/9100b3a8-ca10-466e-9ad9-0f2e8a895d95" /><img width="415" height="868" alt="5" src="https://github.com/user-attachments/assets/f96ebafc-db24-4043-9fb9-8afed37681df" />
-<img width="406" height="862" alt="4" src="https://github.com/user-attachments/assets/16a848a3-e8bc-4aab-bcc6-995e364d5411" />
+                    </div>[recipe_app_guide.html](https://github.com/user-attachments/files/24563378/recipe_app_guide.html)
 
 
                 </div>
